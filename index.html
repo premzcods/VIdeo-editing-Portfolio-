@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Reel — Video Editor Portfolio</title>
+<meta name="description" content="Selected works by a freelance video editor." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <a href="#" class="brand">Reel<span>.</span></a>
+    <nav>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <p class="eyebrow reveal">Freelance Video Editor</p>
+    <h1 class="reveal">Stories,<br/>cut with intent.</h1>
+    <p class="lede reveal">A small selection of recent edits — commercials, music videos, and short films.</p>
+    <a href="#work" class="cta reveal">View work →</a>
+  </section>
+
+  <main id="work" class="grid">
+    <!-- Cards are generated from videos.js -->
+  </main>
+
+  <section id="about" class="about">
+    <h2 class="reveal">About</h2>
+    <p class="reveal">I'm a video editor focused on rhythm, restraint, and emotional pacing. I work with brands, musicians, and independent filmmakers around the world.</p>
+  </section>
+
+  <footer id="contact">
+    <h2 class="reveal">Let's work together.</h2>
+    <a href="mailto:hello@example.com" class="cta reveal">hello@example.com</a>
+    <p class="copy">© <span id="year"></span> Reel. All rights reserved.</p>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="close" id="closeLb" aria-label="Close">×</button>
+    <video id="lbVideo" controls playsinline></video>
+  </div>
+
+  <script src="videos.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
